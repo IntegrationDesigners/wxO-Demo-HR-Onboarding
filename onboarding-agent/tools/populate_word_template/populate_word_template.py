@@ -4,7 +4,7 @@ Uses docxtpl library for template population.
 """
 
 from ibm_watsonx_orchestrate.agent_builder.tools import tool
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import io
 import json
 from typing import Dict, Any
